@@ -1,1 +1,1 @@
-*ctypes is a hello world for the ctypes module of Python. I got it working on Linux, but most of it is stuff that claims to be cross-platform.
+*ctypes is a simple example for the ctypes module of Python. I got it working on Linux, but most of it is stuff that claims to be cross-platform.
